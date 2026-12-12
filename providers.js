@@ -349,6 +349,10 @@ module.exports = [
         slug: 'Logto', name: 'Logto',
         maintainers: [],
       },
+      {
+        slug: 'Tuurio', name: 'Tuurio ID',
+        maintainers: [],
+      },
     ],
   },
   {

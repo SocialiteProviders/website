@@ -1025,6 +1025,10 @@ module.exports = [
         slug: 'Spotify', name: 'Spotify',
         maintainers: [],
       },
+      {
+        slug: 'Tidal', name: 'TIDAL',
+        maintainers: [],
+      },
     ],
   },
   {

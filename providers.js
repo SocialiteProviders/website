@@ -349,6 +349,10 @@ module.exports = [
         slug: 'Tuurio', name: 'Tuurio ID',
         maintainers: [],
       },
+      {
+        slug: 'MaxWebApp', name: 'MAX Web App',
+        maintainers: [],
+      },
     ],
   },
   {

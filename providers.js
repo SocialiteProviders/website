@@ -433,6 +433,10 @@ module.exports = [
         slug: 'EpicGames', name: 'Epic Games',
         maintainers: [],
       },
+      {
+        slug: 'Hytale', name: 'Hytale',
+        maintainers: [],
+      },
     ],
   },
   {

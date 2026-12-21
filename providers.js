@@ -71,7 +71,7 @@ module.exports = [
       },
       {
         slug: 'Facebook', name: 'Facebook',
-        maintainers: [],
+        maintainers: ['autaut03'],
       },
       {
         slug: 'Flattr', name: 'Flattr',
@@ -95,7 +95,7 @@ module.exports = [
       },
       {
         slug: 'GitHub', name: 'GitHub',
-        maintainers: [],
+        maintainers: ['antonkomarev'],
       },
       {
         slug: 'GitLab', name: 'GitLab',
@@ -103,7 +103,7 @@ module.exports = [
       },
       {
         slug: 'Google-Plus', name: 'Google',
-        maintainers: [],
+        maintainers: ['xstoop'],
       },
       {
         slug: 'Imgur', name: 'Imgur',
@@ -175,7 +175,7 @@ module.exports = [
       },
       {
         slug: 'OAuthgen', name: 'OAuthgen',
-        maintainers: [],
+        maintainers: ['icernn03'],
       },
       {
         slug: 'Odnoklassniki', name: 'Odnoklassniki',
@@ -231,7 +231,7 @@ module.exports = [
       },
       {
         slug: 'Snapchat', name: 'Snapchat',
-        maintainers: [],
+        maintainers: ['alekserok'],
       },
       {
         slug: 'StackExchange', name: 'StackExchange',
@@ -291,11 +291,11 @@ module.exports = [
       },
       {
         slug: 'WeChatServiceAccount', name: 'WeChat Service Account',
-        maintainers: [],
+        maintainers: ['shaunthegeek'],
       },
       {
         slug: 'WeChatWeb', name: 'WeChat Web',
-        maintainers: [],
+        maintainers: ['shaunthegeek'],
       },
       {
         slug: 'Weibo', name: 'Weibo',
@@ -443,7 +443,7 @@ module.exports = [
     name: 'Education / Career', providers: [
       {
         slug: 'Acclaim', name: 'Acclaim',
-        maintainers: [],
+        maintainers: ['knvpk'],
       },
       {
         slug: 'App.net', name: 'AppNet',
@@ -471,7 +471,7 @@ module.exports = [
       },
       {
         slug: 'HabrCareer', name: 'Habr Career',
-        maintainers: [],
+        maintainers: ['saundefined'],
       },
       {
         slug: 'HarID', name: 'HarID',
@@ -479,7 +479,7 @@ module.exports = [
       },
       {
         slug: 'HeadHunter', name: 'HeadHunter',
-        maintainers: [],
+        maintainers: ['saundefined'],
       },
       {
         slug: 'Indeed', name: 'Indeed',
@@ -491,7 +491,7 @@ module.exports = [
       },
       {
         slug: 'MoiKrug', name: 'MoiKrug',
-        maintainers: [],
+        maintainers: ['saundefined'],
       },
       {
         slug: 'NFDILogin', name: 'NFDI Login',
@@ -515,7 +515,7 @@ module.exports = [
       },
       {
         slug: 'SURFconext', name: 'SURFconext',
-        maintainers: [],
+        maintainers: ['Jimbolino'],
       },
       {
         slug: 'Usos', name: 'USOS',
@@ -559,7 +559,7 @@ module.exports = [
       },
       {
         slug: 'Bitbucket', name: 'Bitbucket',
-        maintainers: [],
+        maintainers: ['antonkomarev'],
       },
       {
         slug: 'Bit.ly', name: 'Bitly',
@@ -703,7 +703,7 @@ module.exports = [
       },
       {
         slug: 'Mailru', name: 'Mailru',
-        maintainers: [],
+        maintainers: ['saundefined'],
       },
       {
         slug: 'MakerLog', name: 'MakerLog',
@@ -743,7 +743,7 @@ module.exports = [
       },
       {
         slug: 'OSChina', name: 'OSChina',
-        maintainers: [],
+        maintainers: ['dingdayu'],
       },
       {
         slug: 'Ovh', name: 'OVH',
@@ -767,7 +767,7 @@ module.exports = [
       },
       {
         slug: 'ProductHunt', name: 'ProductHunt',
-        maintainers: [],
+        maintainers: ['kylekatarnls'],
       },
       {
         slug: 'QuickBooks', name: 'QuickBooks',
@@ -815,11 +815,11 @@ module.exports = [
       },
       {
         slug: 'Teamleader', name: 'Teamleader',
-        maintainers: [],
+        maintainers: ['martin-skroch'],
       },
       {
         slug: 'Teamweek', name: 'Teamweek',
-        maintainers: [],
+        maintainers: ['dees040'],
       },
       {
         slug: 'TikTokShop', name: 'TikTok Shop',
@@ -867,7 +867,7 @@ module.exports = [
       },
       {
         slug: 'Zoho', name: 'Zoho',
-        maintainers: [],
+        maintainers: ['musamamasood'],
       },
       {
         slug: 'Zoom', name: 'Zoom',
@@ -879,7 +879,7 @@ module.exports = [
     name: 'Government / University', providers: [
       {
         slug: 'ClaveUnica', name: 'ClaveUnica',
-        maintainers: [],
+        maintainers: ['rodrigore'],
       },
       {
         slug: 'FranceConnect', name: 'FranceConnect',
@@ -903,11 +903,11 @@ module.exports = [
       },
       {
         slug: 'UCL', name: 'UCL',
-        maintainers: [],
+        maintainers: ['balping'],
       },
       {
         slug: 'UFS', name: 'UFS',
-        maintainers: [],
+        maintainers: ['claudsonm'],
       },
     ],
   },
@@ -935,7 +935,7 @@ module.exports = [
       },
       {
         slug: 'Mediacube', name: 'MediaCube',
-        maintainers: [],
+        maintainers: ['Kladislav'],
       },
       {
         slug: 'MercadoPago', name: 'MercadoPago',
@@ -1087,11 +1087,11 @@ module.exports = [
       },
       {
         slug: 'Flexkids', name: 'Flexkids',
-        maintainers: [],
+        maintainers: ['steffjenl'],
       },
       {
         slug: 'GarminConnect', name: 'GarminConnect',
-        maintainers: [],
+        maintainers: ['claudiodekker'],
       },
       {
         slug: 'OpenStreetMap', name: 'OpenStreetMap',
@@ -1099,7 +1099,7 @@ module.exports = [
       },
       {
         slug: 'PeeringDB', name: 'PeeringDB',
-        maintainers: [],
+        maintainers: ['barryo'],
       },
       {
         slug: 'RunKeeper', name: 'RunKeeper',
@@ -1163,7 +1163,7 @@ module.exports = [
       },
       {
         slug: 'Microsoft-TeamService', name: 'Microsoft TeamService',
-        maintainers: ['amaelftah'],
+        maintainers: [],
       },
       {
         slug: 'Jira', name: 'Jira',

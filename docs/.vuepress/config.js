@@ -1,5 +1,6 @@
 const categories = require('../../providers')
 const contributors = require('../../contributors.json')
+const popular = require('../../popular.json')
 const { blogPages, applyBlogLastUpdated, sitemapDateFormatter } = require('./lib/blog')
 
 // Provider READMEs may carry YAML frontmatter (e.g. `category`) used by the
@@ -19,6 +20,19 @@ const generatedSidebar = categories.map(cat => {
     }),
   }
 })
+
+const allProviders = categories.flatMap(cat => cat.providers)
+
+const popularSidebar = {
+  title: 'Popular',
+  collapsable: false,
+  // The page's headings are already listed under its own category
+  sidebarDepth: 0,
+  children: popular
+    .map(slug => allProviders.find(c => c.slug === slug))
+    .filter(Boolean)
+    .map(c => [`/${c.slug}/`, c.name]),
+}
 
 module.exports = {
   title: 'Socialite Providers',
@@ -53,6 +67,7 @@ module.exports = {
             ['/contribute/', 'Contribute'],
           ],
         },
+        popularSidebar,
       ].concat(generatedSidebar),
     },
   },

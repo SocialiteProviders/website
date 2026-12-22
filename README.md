@@ -16,7 +16,7 @@ Open `providers.js` and add your channel to the correct category. The slug shoul
 `maintainers` is a list of github usernames that maintain the channel (they appear in the header of the channel page on the website).
 The original author and anyone with more than 5 merged PRs to the channel are added to it automatically, so it can usually be left empty.
 
-Contributors and their merged PR counts come from `contributors.json`. To refresh it, run `GITHUB_TOKEN=xxx yarn contributors`.
+Contributors and their merged PR counts come from `contributors.json`. Each deploy refreshes it when `GITHUB_TOKEN` is set in Netlify, and falls back to the committed file otherwise. To refresh the committed file, run `GITHUB_TOKEN=xxx yarn contributors`.
 
 This will add the channel to the sidebar, and pull in the `README.md` from the repository during the build. 
 

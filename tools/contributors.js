@@ -36,7 +36,7 @@ async function fetchHalf (direction) {
   let after = null
 
   for (;;) {
-    const { data } = await axios.post('https://api.github.com/graphql', { query: QUERY, variables: { direction, after } }, { headers })
+    const { data } = await axios.post('https://api.github.com/graphql', { query: QUERY, variables: { direction, after } }, { headers, timeout: 30000 })
     if (data.errors) throw new Error(JSON.stringify(data.errors))
 
     const page = data.data.repository.pullRequests
@@ -86,7 +86,7 @@ async function main () {
   const [oldest, newest, overrides] = await Promise.all([
     fetchHalf('ASC'),
     fetchHalf('DESC'),
-    axios.get('https://raw.githubusercontent.com/SocialiteProviders/Providers/master/split-overrides.json'),
+    axios.get('https://raw.githubusercontent.com/SocialiteProviders/Providers/master/split-overrides.json', { timeout: 30000 }),
   ])
   const prs = [...new Map([...oldest, ...newest].map(pr => [pr.number, pr])).values()]
   const directories = Object.fromEntries(Object.entries(overrides.data).map(([directory, slug]) => [slug, directory]))

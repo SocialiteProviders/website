@@ -1,5 +1,6 @@
 [build]
-  command = "yarn build"
+  # Without a GITHUB_TOKEN, or if GitHub is down, build with the committed contributors.json
+  command = "yarn contributors || echo 'Using the committed contributors.json'; yarn build"
   publish = "dist"
 
 [build.environment]

@@ -18,6 +18,8 @@ The original author and anyone with more than 5 merged PRs to the channel are ad
 
 Contributors and their merged PR counts come from `contributors.json`. Each deploy refreshes it when `GITHUB_TOKEN` is set in Netlify, and falls back to the committed file otherwise. To refresh the committed file, run `GITHUB_TOKEN=xxx yarn contributors`.
 
+The Popular section of the sidebar comes from `popular.json`, the top 10 providers by monthly Packagist downloads. Each deploy refreshes it too, or run `yarn popular`.
+
 This will add the channel to the sidebar, and pull in the `README.md` from the repository during the build. 
 
 ```js

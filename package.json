@@ -6,7 +6,8 @@
   },
   "scripts": {
     "dev": "vuepress dev docs",
-    "build": "vuepress build docs"
+    "build": "vuepress build docs",
+    "contributors": "node tools/contributors.js"
   },
   "dependencies": {
     "async": "^3.2.6",

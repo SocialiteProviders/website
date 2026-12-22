@@ -13,7 +13,10 @@ yarn build # Build the static site
 ## Adding new Channels
 
 Open `providers.js` and add your channel to the correct category. The slug should be set as the github repository name.
-`maintainers` is a list of github usernames that maintain the channel (they appear in the header of the channel page on the website)
+`maintainers` is a list of github usernames that maintain the channel (they appear in the header of the channel page on the website).
+The original author and anyone with more than 5 merged PRs to the channel are added to it automatically, so it can usually be left empty.
+
+Contributors and their merged PR counts come from `contributors.json`. To refresh it, run `GITHUB_TOKEN=xxx yarn contributors`.
 
 This will add the channel to the sidebar, and pull in the `README.md` from the repository during the build. 
 

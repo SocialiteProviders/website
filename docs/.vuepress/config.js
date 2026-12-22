@@ -1,4 +1,5 @@
 const categories = require('../../providers')
+const contributors = require('../../contributors.json')
 const { blogPages, applyBlogLastUpdated, sitemapDateFormatter } = require('./lib/blog')
 
 // Provider READMEs may carry YAML frontmatter (e.g. `category`) used by the
@@ -87,7 +88,7 @@ module.exports = {
           content = ''
         }
 
-        content = `<ProviderHeader slug="${provider.slug}" :maintainers='${JSON.stringify(provider.maintainers)}'></ProviderHeader>\n` +
+        content = `<ProviderHeader slug="${provider.slug}" :maintainers='${JSON.stringify(provider.maintainers)}' :contributors='${JSON.stringify(contributors[provider.slug] || [])}'></ProviderHeader>\n` +
           content
 
         if (provider.deprecated) {
